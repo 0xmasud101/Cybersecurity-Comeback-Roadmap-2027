@@ -208,7 +208,7 @@ Copy this table into your own repository and tick items as you finish them.
 
 ## Credits and notes
 
-- This roadmap combines my own plan with ideas from a public Bangla beginner roadmap: [Community name and link: add here]. Their roadmap is theirs, please credit them if you use it.
+- This roadmap combines my own plan with ideas from a public beginner roadmap.Their roadmap is theirs.
 - Platform names belong to their owners. This repository does not contain any paid course content.
 - All write-ups here avoid spoilers for active machines.
 - Found an error or an outdated link? Open an issue.
